@@ -1439,6 +1439,7 @@ PRODUCT_PACKAGES += \
     uimremoteclient \
     uimremoteserver \
     AppDirectedSMSService \
+    EuiccGoogle \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     HotwordEnrollmentYGoogleHEXAGON_WIDEBAND \
     WfcActivation \
